@@ -1,0 +1,10 @@
+{
+  "svgPath": "ted-electric.svg",
+  "svgFilename": "ted-electric.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "useSvgColor": true,
+  "rotateSpeed": 0.3,
+  "source": "https://www.tedelectric.eu/"
+}
